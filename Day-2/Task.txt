@@ -32,3 +32,50 @@ Requirements:
 10. Delete the file studentData.txt.
 
 11. Finally, delete the StudentRecords folder.
+
+
+
+#####################################################################
+
+
+Problem Statement
+
+Create a Student Attendance Management System using asynchronous methods of the Node.js File System (fs) module.
+
+Given Data
+
+The following students are present today:
+
+Rahul
+
+Priya
+
+Aman
+
+Requirements
+
+Create a folder named Attendance.
+
+Inside the folder, create a file named attendance.txt.
+
+Store the given student names inside attendance.txt.
+
+Read the file and display all student names on the console.
+
+Add the following students to the existing file:
+
+Neha
+
+Karan
+
+Read the updated file again and display all student names.
+
+Rename attendance.txt to studentAttendance.txt.
+
+Check whether studentAttendance.txt exists or not.
+
+Display all files present inside the Attendance folder.
+
+Delete the file studentAttendance.txt.
+
+Finally, delete the Attendance folder.

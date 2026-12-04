@@ -15,9 +15,11 @@ const fs = require("fs");
 
 // fs.renameSync("student.txt", "demo.txt");
 
-fs.mkdirSync("StudentRecords");
+// fs.mkdirSync("StudentRecords");
 
 // unlinkSync
 // readdirSync
 //readSync
 //rmdirSync
+
+//https://github.com/rlavinsh/Node_JS_MWF_Eve-2
