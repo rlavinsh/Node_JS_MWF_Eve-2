@@ -1,4 +1,4 @@
-const fs = require("fs");
+// const fs = require("fs");
 
 // Step-1
 // fs.mkdir("Attendance", (err) => {
@@ -31,10 +31,10 @@ const fs = require("fs");
 // });
 
 //step-4
-fs.appendFile("./Attendance/attendance.txt", `\nNeha\nKaran`, (err) => {
-  if (err) {
-    console.log(err);
-    return;
-  }
-  console.log("student name updated");
-});
+// fs.appendFile("./Attendance/attendance.txt", `\nNeha\nKaran`, (err) => {
+//   if (err) {
+//     console.log(err);
+//     return;
+//   }
+//   console.log("student name updated");
+// });
