@@ -1,5 +1,3 @@
-// let students = [ { id: 1, name: "Rahul", course: "Node", }, { id: 2, name: "Aman", course: "React", }, ];
-
 // Ab niche diye gaye APIs ko implement kariye:
 
 // GET /allStudents
@@ -30,3 +28,46 @@
 // Response me "Student Deleted" message bhejiye.
 
 // Agar user koi aisa route hit kare jo exist nahi karta, to response me "Route Not Found" return kariye.
+
+const express = require("express");
+
+const app = express();
+
+let students = [
+  { id: 1, name: "Rahul", course: "Node" },
+  { id: 2, name: "Aman", course: "React" },
+];
+
+app.get("/", (req, res) => {
+  res.send("Bhai server chal raha hein paise lagh rahe hein");
+});
+
+app.get("/allStudents", (req, res) => {
+  res.send(students);
+});
+
+app.post("/createStudents", (req, res) => {
+  let newStudent = { id: 3, name: "Priya", course: "Java" };
+  students.push(newStudent);
+  res.send("Student Added");
+});
+
+app.patch("/updateStudentDetail", (req, res) => {
+  students[1].course = "MERN";
+  res.send("Course Updated");
+});
+
+app.put("/updateStudent", (req, res) => {
+  students[1] = { id: 2, name: "Aman Kumar", course: "Backend" };
+
+  res.send("Student Replaced");
+});
+
+app.delete("/deleteStudent", (req, res) => {
+  students.pop();
+  res.send("Student Deleted");
+});
+
+app.listen(5001, () => {
+  console.log("server run ho raha hein 5001");
+});
