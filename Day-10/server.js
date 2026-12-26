@@ -38,7 +38,7 @@ app.get("/", (req, res) => {
 });
 
 app.get("/allProducts", (req, res) => {
-  //   console.log(req.query);
+  // console.log(req.query);
   let category = req.query.category;
   let stock = Number(req.query.stock);
   //   console.log(category);
@@ -46,13 +46,17 @@ app.get("/allProducts", (req, res) => {
   let filterProducts = [...products];
   //   console.log(filterProducts);
 
-  filterProducts = filterProducts.filter((product) => {
-    return product.category == category;
-  });
+  if (category) {
+    filterProducts = filterProducts.filter((product) => {
+      return product.category == category;
+    });
+  }
 
-  filterProducts = filterProducts.filter((product) => {
-    return product.stock >= stock;
-  });
+  if (stock) {
+    filterProducts = filterProducts.filter((product) => {
+      return product.stock >= stock;
+    });
+  }
 
   res.send(filterProducts);
 });
